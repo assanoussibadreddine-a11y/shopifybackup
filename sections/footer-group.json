@@ -1,0 +1,451 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer_trust_bar": {
+      "type": "section",
+      "name": "Trust Bar",
+      "blocks": {
+        "trust_2": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "icon_2": {
+              "type": "icon",
+              "settings": {
+                "icon": "shield-check",
+                "width": 32
+              }
+            },
+            "text_2": {
+              "type": "text",
+              "settings": {
+                "text": "<p><strong>30-Day Returns</strong></p><p>Hassle-free guarantee</p>",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            }
+          },
+          "block_order": ["icon_2", "text_2"]
+        },
+        "trust_3": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "icon_3": {
+              "type": "icon",
+              "settings": {
+                "icon": "lock",
+                "width": 32
+              }
+            },
+            "text_3": {
+              "type": "text",
+              "settings": {
+                "text": "<p><strong>Secure Checkout</strong></p><p>100% protected</p>",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            }
+          },
+          "block_order": ["icon_3", "text_3"]
+        },
+        "trust_4": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "icon_4": {
+              "type": "icon",
+              "settings": {
+                "icon": "heart",
+                "width": 32
+              }
+            },
+            "text_4": {
+              "type": "text",
+              "settings": {
+                "text": "<p><strong>Handcrafted</strong></p><p>With love & care</p>",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            }
+          },
+          "block_order": ["icon_4", "text_4"]
+        },
+        "trust_5": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "icon_5": {
+              "type": "icon",
+              "settings": {
+                "icon": "leaf",
+                "width": 32
+              }
+            },
+            "text_5": {
+              "type": "text",
+              "settings": {
+                "text": "<p><strong>Eco-Friendly</strong></p><p>Sustainable materials</p>",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            }
+          },
+          "block_order": ["icon_5", "text_5"]
+        }
+      },
+      "block_order": ["trust_2", "trust_3", "trust_4", "trust_5"],
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "color_scheme": "scheme-2",
+        "padding-block-start": 24,
+        "padding-block-end": 24
+      }
+    },
+    "footer_m9NzUG": {
+      "type": "footer",
+      "blocks": {
+        "about_group": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "gap": 12,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "logo_text": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>✨ CozyBookNook</h2>",
+                "alignment": "left",
+                "type_preset": "h4",
+                "color": "#ffffff"
+              }
+            },
+            "tagline_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p><em>Where Stories Come to Life</em></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.8rem",
+                "color": "#cccccc"
+              }
+            },
+            "about_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p>We create handcrafted miniature worlds filled with charm and imagination. Each book nook is designed to inspire calm, creativity, and a love for stories. Perfect for book lovers, collectors, and dreamers.</p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem",
+                "color": "#ffffff"
+              }
+            }
+          },
+          "block_order": ["logo_text", "tagline_text", "about_text"]
+        },
+        "catalog_menu": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "catalog_title": {
+              "type": "text",
+              "settings": {
+                "text": "<h3>Catalog</h3>",
+                "alignment": "left",
+                "type_preset": "h5",
+                "color": "#ffffff"
+              }
+            },
+            "shop_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/collections/all\">Shop</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            },
+            "best_sellers_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/collections/best-sellers\">Best Sellers</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            },
+            "new_releases_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/collections/new-releases\">New Releases</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            },
+            "about_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/pages/about\">About</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            },
+            "contact_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/pages/contact\">Contact</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            },
+            "faq_link": {
+              "type": "text",
+              "settings": {
+                "text": "<p><a href=\"/#faq\">FAQ</a></p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem"
+              }
+            }
+          },
+          "block_order": ["catalog_title", "shop_link", "best_sellers_link", "new_releases_link", "about_link", "contact_link", "faq_link"]
+        },
+        "contact_group": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "contact_title": {
+              "type": "text",
+              "settings": {
+                "text": "<h3>Get In Touch</h3>",
+                "alignment": "left",
+                "type_preset": "h5",
+                "color": "#ffffff"
+              }
+            },
+            "hours_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p>🕐 Mon-Fri: 9am-6pm EST</p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem",
+                "color": "#ffffff"
+              }
+            },
+            "support_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p>💬 We typically respond within 24 hours</p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem",
+                "color": "#ffffff"
+              }
+            },
+            "social_links_contact": {
+              "type": "social-links",
+              "settings": {
+                "facebook_url": "https://web.facebook.com/profile.php?id=61587982093817",
+                "instagram_url": "https://www.instagram.com/cozyb0oknook",
+                "pinterest_url": "https://www.pinterest.com/Cozyb0oknook"
+              }
+            }
+          },
+          "block_order": ["contact_title", "hours_text", "support_text", "social_links_contact"]
+        },
+        "newsletter_group": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fill",
+            "inherit_color_scheme": true
+          },
+          "blocks": {
+            "newsletter_heading": {
+              "type": "text",
+              "settings": {
+                "text": "<h3>Join Our Community 💌</h3>",
+                "alignment": "left",
+                "type_preset": "h5",
+                "color": "#ffffff"
+              }
+            },
+            "newsletter_text": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Get exclusive deals, early access to new products, and book nook inspiration delivered to your inbox!</p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.875rem",
+                "color": "#ffffff"
+              }
+            },
+            "newsletter_benefits": {
+              "type": "text",
+              "settings": {
+                "text": "<p>✨ 10% off your first order<br>🎁 Monthly giveaways<br>📚 Book recommendations & tips</p>",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font_size": "0.8rem",
+                "color": "#cccccc"
+              }
+            }
+          },
+          "block_order": ["newsletter_heading", "newsletter_text", "newsletter_benefits"]
+        },
+        "email_signup_crihX7": {
+          "type": "email-signup",
+          "settings": {
+            "width": "fill",
+            "custom_width": 100,
+            "inherit_color_scheme": true,
+            "heading": "",
+            "heading_preset": "h3",
+            "border_style": "all",
+            "border_width": 1,
+            "border_radius": 100,
+            "input_type_preset": "paragraph",
+            "style_class": "button-unstyled",
+            "display_type": "text",
+            "label": "Subscribe",
+            "integrated_button": true,
+            "button_type_preset": "h5"
+          }
+        }
+      },
+      "block_order": ["about_group", "catalog_menu", "contact_group", "newsletter_group", "email_signup_crihX7"],
+      "name": "t:names.footer",
+      "settings": {
+        "section_width": "page-width",
+        "gap": 40,
+        "color_scheme": "scheme-black-header",
+        "padding-block-start": 48,
+        "padding-block-end": 30
+      }
+    },
+    "footer_utilities_jLGE8U": {
+      "type": "footer-utilities",
+      "blocks": {
+        "footer_copyright_jweRK8": {
+          "type": "footer-copyright",
+          "settings": {
+            "show_powered_by": true,
+            "font_size": "0.75rem",
+            "case": "none"
+          }
+        },
+        "social_links_utilities": {
+          "type": "social-links",
+          "settings": {
+            "facebook_url": "https://web.facebook.com/profile.php?id=61587982093817",
+            "instagram_url": "https://www.instagram.com/cozyb0oknook",
+            "pinterest_url": "https://www.pinterest.com/Cozyb0oknook"
+          }
+        },
+        "footer_policy_list_VCdnpa": {
+          "type": "footer-policy-list",
+          "settings": {
+            "font_size": "0.75rem",
+            "case": "none"
+          }
+        }
+      },
+      "block_order": ["footer_copyright_jweRK8", "social_links_utilities", "footer_policy_list_VCdnpa"],
+      "name": "t:names.utilities",
+      "settings": {
+        "section_width": "page-width",
+        "gap": 24,
+        "divider_thickness": 1,
+        "color_scheme": "scheme-black-header",
+        "padding-block-start": 20,
+        "padding-block-end": 32
+      }
+    }
+  },
+  "order": [
+    "footer_trust_bar",
+    "footer_m9NzUG",
+    "footer_utilities_jLGE8U"
+  ]
+}
